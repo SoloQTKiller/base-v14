@@ -1,0 +1,30 @@
+{
+  "name": "base-v14",
+  "version": "1.0.0",
+  "description": "Discord bot base v14",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SoloQTKiller/base-v14.git"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "base",
+    "v14"
+  ],
+  "author": "SoloQTKiller",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SoloQTKiller/base-v14/issues"
+  },
+  "homepage": "https://github.com/SoloQTKiller/base-v14#readme",
+  "dependencies": {
+    "discord.js": "^14.24.2",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^8.19.4"
+  }
+}

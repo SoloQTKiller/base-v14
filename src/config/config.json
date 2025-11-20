@@ -1,0 +1,5 @@
+{
+    "mongoose": "SEU-BANCO-DE-DADOS-MONGODB",
+    "server": "ID-DO-SEU-SERVIDOR",
+    "prefix": "!"
+}
