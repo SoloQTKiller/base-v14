@@ -31,7 +31,7 @@ Desenvolvido por [SoloQTKiller](https://github.com/SoloQTKiller).
 
 1.  **Clonar o repositório:**
     ```bash
-    git clone [https://github.com/SoloQTKiller/base-v14.git](https://github.com/SoloQTKiller/base-v14.git)
+    git clone https://github.com/SoloQTKiller/base-v14.git
     cd base-v14
     ```
 
